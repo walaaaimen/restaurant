@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a class="logo" href="#">Foody</a>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#book-table">Book Table</a>
+            </nav>
+
+            <a href="#book-table" class="btn">Order Now</a>
+
+        </div>
+
+    </header>
+
+
+    <section class="home">
+        <div class="homeCont">
+
+            <h1>Fast Food Restaurant</h1>
+            <p>Welcome to Foody, where deliciousness meets speed! We serve mouth-watering burgers,
+                crispy fries, and irresistible snacks made fresh every day. Whether you're grabbing a quick bite on the
+                go or enjoying a meal with friends and family, our fast, friendly service and tasty menu will leave you
+                coming back for more. Taste the difference and satisfy your cravings with every bite!</p>
+            <a href="#book-table" class="btn">Order Now</a>
+        </div>
+
+
+    </section>
+
+    <section class="menu" id="menu">
+        <section class="menu">
+            <h2>Our Menu</h2>
+
+            <!-- Categories -->
+            <div class="categories">
+                <button class="active" onclick="filterMenu('all', event)">All</button>
+                <button onclick="filterMenu('burger', event)">Burgers</button>
+                <button onclick="filterMenu('pizza', event)">Pizza</button>
+                <button onclick="filterMenu('fries', event)">Fries</button>
+                <button onclick="filterMenu('drinks', event)">Drinks</button>
+
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Pizza Items -->
+                <div class="card" data-category="pizza">
+                    <img src="asets/Classic-Pepperoni.jpg" alt="Pepperoni Pizza">
+                    <div class="card-body">
+                        <div>
+                            <h5>Classic Pepperoni</h5>
+                            <p>Traditional pizza with mozzarella cheese, tomato sauce, and extra pepperoni slices.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$18</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="pizza">
+                    <img src="asets/Pizza_with_vegetables.jpg" alt="Vegetarian Pizza">
+                    <div class="card-body">
+                        <div>
+                            <h5>Pizza with vegetables</h5>
+                            <p>Loaded with bell peppers, onions, mushrooms, olives, and fresh tomatoes.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$16</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="pizza">
+                    <img src="asets/pizza-2446700_1280.jpg" alt="Margherita Pizza">
+                    <div class="card-body">
+                        <div>
+                            <h5>Margherita Classic</h5>
+                            <p>Simple yet delicious with fresh mozzarella, basil, and San Marzano tomatoes.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$15</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="pizza">
+                    <img src="asets/pizza4.jpg" alt="BBQ Chicken Pizza">
+                    <div class="card-body">
+                        <div>
+                            <h5>BBQ Chicken Supreme</h5>
+                            <p>Tangy BBQ sauce, grilled chicken, red onions, and cilantro on a crispy crust.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$19</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burger Items -->
+                <div class="card" data-category="burger">
+                    <img src="asets/burger1.jpg" alt="Classic Burger">
+                    <div class="card-body">
+                        <div>
+                            <h5>Classic Cheeseburger</h5>
+                            <p>Juicy beef patty with cheddar cheese, lettuce, tomato, and special sauce.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$14</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="burger">
+                    <img src="asets/cheeseburger-7580676_1280.jpg" alt="Bacon Burger">
+                    <div class="card-body">
+                        <div>
+                            <h5>Bacon Double Cheeseburger</h5>
+                            <p>Two beef patties, crispy bacon, American cheese, and smoky BBQ sauce.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$17</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="burger">
+                    <img src="asets/mushroom-burger-7323675_1280.jpg" alt="Veggie Burger">
+                    <div class="card-body">
+                        <div>
+                            <h5>Mushroom Swiss Burger</h5>
+                            <p>Beef patty topped with sautéed mushrooms, Swiss cheese, and garlic aioli.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$16</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="burger">
+                    <img src="asets/spicy-burger-7323694_1280.jpg" alt="Spicy Burger">
+                    <div class="card-body">
+                        <div>
+                            <h5>Spicy Jalapeño Burger</h5>
+                            <p>Spicy beef patty with pepper jack cheese, fresh jalapeños, and chipotle mayo.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$15</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Fries Items -->
+                <div class="card" data-category="fries">
+                    <img src="asets/fries1.jpg" alt="Classic Fries">
+                    <div class="card-body">
+                        <div>
+                            <h5>Classic French Fries</h5>
+                            <p>Crispy golden fries seasoned with sea salt, served with ketchup.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$6</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="fries">
+                    <img src="asets/fries2.jpg" alt="Cheese Fries">
+                    <div class="card-body">
+                        <div>
+                            <h5>Loaded Cheese Fries</h5>
+                            <p>Crispy fries topped with melted cheese, bacon bits, and green onions.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$9</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Drink Items -->
+                <div class="card" data-category="drinks">
+                    <img src="asets/ice-cold-5135749_1280.jpg" alt="Soft Drinks">
+                    <div class="card-body">
+                        <div>
+                            <h5>Refreshing Soft Drinks</h5>
+                            <p>Choice of Coca-Cola, Sprite, Fanta</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$3</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-category="drinks">
+                    <img src="asets/chocolate-smoothie-1058191_1280.jpg" alt="Milkshake">
+                    <div class="card-body">
+                        <div>
+                            <h5>Chocolate Milkshake</h5>
+                            <p>Rich and creamy chocolate milkshake topped with whipped cream and chocolate syrup.</p>
+                        </div>
+                        <div class="price-cart">
+                            <span class="price">$5</span>
+                            <button class="btn-cart">🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                function filterMenu(category, event) {
+                    const buttons = document.querySelectorAll('.categories button');
+                    buttons.forEach(btn => btn.classList.remove('active'));
+                    event.target.classList.add('active');
+
+                    const cards = document.querySelectorAll('.menu-grid .card');
+                    cards.forEach(card => {
+                        if (category === 'all' || card.dataset.category === category) {
+                            card.style.display = 'flex';
+                            card.style.animation = 'fadeIn 0.5s ease forwards';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                }
+            </script>
+        </section>
+
+
+    </section>
+
+    <section class="about" id="about">
+        <h1>We Are Foody</h1>
+        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in
+            some form, by injected humour, or randomised words which don't look even slightly believable. If you are
+            going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the
+            middle of text. All</p>
+
+    <div class="about-mission">
+        <h2>Our Mission</h2>
+        <p>To serve delicious, high-quality food with a smile and create an unforgettable dining experience for all our guests.</p>
+    </div>
+
+    <div class="about-features">
+        <h2>Why Choose Us?</h2>
+        <div class="features-cards">
+            <div class="card">
+                <h3>Fresh Ingredients</h3>
+                <p>We use only the freshest ingredients to prepare our meals daily.</p>
+            </div>
+            <div class="card">
+                <h3>Fast Service</h3>
+                <p>Our staff ensures quick and efficient service so you can enjoy your meal without waiting.</p>
+            </div>
+            <div class="card">
+                <h3>Cozy Atmosphere</h3>
+                <p>Relax and enjoy your food in a welcoming and comfortable environment.</p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    </section>
+
+    <section class="book-table" id="book-table">
+        <h2>Book A Table</h2>
+        <form class="form-book" >
+            <input type="text" placeholder="Name" required>
+            <input type="tel" placeholder="Phone number" required>
+            <input type="email" placeholder="Your Email" required>
+           <div class="form-group">
+            <label for="guests">Number of Guests:</label>
+            <select id="guests" name="guests" required >
+                <option value="">Select Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6+ Guests</option>
+            </select>
+        </div>
+        <input type="date" required>
+
+        </form>
+        <a href="#" class="bookBtn">Book Now</a>
+    </section>
+
+    <footer>
+        <h2>Contact Us</h2>
+               <div class="contact-grid">
+           
+            <div>
+                <p><strong>Location:</strong> 123 Main Street, Amman, Jordan</p>
+                <p><strong>Phone:</strong> <a href="tel:+962790000000">+962 79 000 0000</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@fastfooddelight.com">info@fastfooddelight.com</a></p>
+
+                <h3 style="margin-top: 30px;">Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+    </footer>
+</body>
+
+</html>
